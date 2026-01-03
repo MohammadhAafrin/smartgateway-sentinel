@@ -1,0 +1,5 @@
+{
+  "name": "SmartGateway Sentinel",
+  "description": "A comprehensive API Gateway simulation and monitoring dashboard featuring rule-based rate limiting, real-time traffic analytics, and an AI-powered smart advisor.",
+  "requestFramePermissions": []
+}
